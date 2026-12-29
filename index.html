@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جرعة · Jur'a</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="canvas">
+
+<figure><figcaption>Cover</figcaption>
+<section class="board cover" data-frame="Cover"><h1>جرعة</h1><p>علبة الدواء التي تعرفها أمك، على شاشة هاتفها. وأنت تطمئن عليها من بعيد.</p></section></figure>
+
+<figure><figcaption>Today · the parent's phone</figcaption>
+<section class="phone" id="today" data-frame="Today">
+  <img class="photo" src="renders/today.jpg" alt="خانة الصباح مفتوحة وفيها ثلاث حبات">
+  <div class="at hello" style="top:34px"><p>الثلاثاء، ٨:٠٠</p><h1>صباح الخير<br><b>يا أم سامر</b></h1></div>
+  <p class="at names" style="top:596px">الضغط، السكر، المعدة</p>
+  <div class="at" style="bottom:26px"><button class="capsule"><span>أخذتها</span><x-icon name="check"></x-icon></button><button class="plain" style="margin-top:14px">ذكّريني بعد ربع ساعة</button></div>
+</section></figure>
+
+<figure><figcaption>Week</figcaption>
+<section class="phone" id="week" data-frame="Week">
+  <img class="photo" src="renders/week.jpg" alt="علبة الأسبوع من الأعلى">
+  <span class="back"><x-icon name="back"></x-icon></span>
+  <h2 class="at" style="top:112px;font-size:32px">علبة <b>الأسبوع</b></h2>
+  <div data-week></div>
+  <p class="at" style="top:738px;font-size:19px;line-height:1.7">أخذتِ ١١ من ١٢ جرعة.<br>حبة ظهر الأحد ما زالت في مكانها.</p>
+</section></figure>
+
+<figure><figcaption>Medicine</figcaption>
+<section class="phone" id="medicine" data-frame="Medicine">
+  <img class="photo fade" src="renders/medicine.jpg" alt="أربع حبات حمراء">
+  <span class="back"><x-icon name="back"></x-icon></span>
+  <h2 class="at" style="top:112px;font-size:34px">دواء <b>الضغط</b></h2>
+  <h2 class="at" style="top:452px;font-size:34px"><b>أربع حبات</b><br>تكفي حتى الجمعة</h2>
+  <ul class="at sheet" style="top:560px"><li><span>الكمية</span><b>حبة واحدة</b></li><li><span>الوقت</span><b>كل صباح، بعد الفطور</b></li></ul>
+  <div class="at" style="bottom:40px"><button class="capsule long" style="--c:var(--red);font-size:23px"><span>اطلبي علبة جديدة</span><x-icon name="bag"></x-icon></button></div>
+</section></figure>
+
+<figure><figcaption>Missed dose</figcaption>
+<section class="phone dusk" id="missed" data-frame="Missed">
+  <img class="photo fade" src="renders/missed.jpg" alt="حبة وحيدة في خانتها">
+  <h2 class="at" style="top:44px;font-size:33px">حبة الظهر<br><b>ما زالت في العلبة</b></h2>
+  <p class="at note" style="top:440px"><small>كما كتبت الصيدلانية ليلى</small>إذا مرّ وقتها، انتظري جرعة الغد. لا تأخذي حبتين معًا.</p>
+  <div class="at" style="bottom:22px"><button class="capsule long" style="--c:var(--amber);color:var(--ink)"><span>أخذتها ونسيت أن أسجّل</span><x-icon name="check"></x-icon></button><button class="plain" style="margin-top:12px">لم آخذها</button><button class="plain">اتصلي بالصيدلانية</button></div>
+</section></figure>
+
+<figure><figcaption>Family · the son's phone</figcaption>
+<section class="phone" id="family" data-frame="Family">
+  <h2 class="at" style="top:72px;font-size:37px">أمك أخذت<br><b>جرعة الصباح</b></h2>
+  <p class="at" style="top:176px;font-size:19px">الساعة ٨:١٢، قبل عشر دقائق</p>
+  <img class="photo" src="renders/day.jpg" style="top:226px;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)" alt="خانات اليوم الأربع">
+  <span class="mark" style="right:71px;top:301px"><x-icon name="check"></x-icon></span>
+  <p class="when" style="right:71px;top:384px"><b>الصباح</b>٨:١٢</p><p class="when" style="right:153.7px;top:384px"><b>الظهر</b>١:٠٠</p><p class="when" style="right:236.3px;top:384px"><b>المساء</b>٧:٠٠</p><p class="when" style="right:319px;top:384px"><b>النوم</b>١٠:٣٠</p>
+  <div class="at refill" style="top:488px"><img src="renders/pill-pressure.png" alt=""><p><b>دواء الضغط</b><br>ينتهي يوم الجمعة</p><button>اطلبه</button></div>
+  <div class="at" style="top:606px"><button class="capsule"><span>اتصل بأمك</span><x-icon name="phone"></x-icon></button></div>
+  <div class="dock"><span class="on">أمي</span><span>العلبة</span><span>التنبيهات</span></div>
+</section></figure>
+
+<figure><figcaption>Add a medicine</figcaption>
+<section class="phone" id="add" data-frame="Add" style="background:linear-gradient(#ffb3a6,var(--salmon) 55%)">
+  <span class="back"><x-icon name="back"></x-icon></span>
+  <img src="renders/pill-cholesterol.png" alt="" style="position:absolute;top:58px;left:75px;width:240px;filter:drop-shadow(0 30px 18px rgb(90 10 20 / .38))">
+  <div class="at" style="top:306px"><p class="ask">ماذا تسمّيه أمك؟</p><p class="typed">دواء الكوليسترول</p></div>
+  <div class="at" style="top:420px"><p class="ask">أي حبة تشبهه؟</p><div class="shapes" style="margin-top:12px"><img class="on" src="renders/pill-cholesterol.png" alt=""><img src="renders/pill-pressure.png" alt=""><img src="renders/pill-stomach.png" alt=""><img src="renders/pill-sugar.png" alt=""><img src="renders/pill-vitamin.png" alt=""></div></div>
+  <div class="at" style="top:562px"><p class="ask">متى تأخذه؟</p><div class="parts" style="margin-top:14px"><span>الصباح</span><span>الظهر</span><span>المساء</span><span class="on">النوم</span></div></div>
+  <div class="at" style="bottom:40px"><button class="capsule" style="--c:var(--lilac)"><span>ضعه في العلبة</span><x-icon name="plus"></x-icon></button></div>
+</section></figure>
+
+<figure><figcaption>Flow</figcaption>
+<section class="board flow" data-frame="Flow">
+  <h2>جرعة واحدة، <b>هاتفان</b></h2>
+  <div class="track"><h3>هاتف الأم</h3>
+    <div><img src="renders/pill-pressure.png" alt=""><b>يحين الوقت</b>تنفتح الخانة وفيها حبوبها كما تراها في يدها.</div>
+    <div><img src="renders/pill-sugar.png" alt=""><b>أخذتها</b>زر واحد كبير على شكل كبسولة.</div>
+    <div><img src="renders/pill-stomach.png" alt=""><b>تفرغ الخانة</b>فلا تأخذ الجرعة مرتين.</div>
+    <div><img src="renders/pill-vitamin.png" alt=""><b>وإذا نسيتها</b>ترى تعليمات الصيدلانية، وليس نصيحة من التطبيق.</div>
+  </div>
+  <div class="track"><h3>هاتف الابن</h3>
+    <div><img src="renders/pill-cholesterol.png" alt=""><b>يملأ العلبة</b>يختار شكل الحبة، والاسم الذي تستخدمه أمه.</div>
+    <div><img src="renders/pill-sugar.png" alt=""><b>يطمئن</b>«أمك أخذت جرعة الصباح» أول ما يراه.</div>
+    <div><img src="renders/pill-vitamin.png" alt=""><b>يتصل</b>يصله تنبيه فقط إذا بقيت الحبة مكانها.</div>
+    <div><img src="renders/pill-pressure.png" alt=""><b>يطلب</b>يعرف اليوم الذي ينتهي فيه الدواء.</div>
+  </div>
+</section></figure>
+
+<figure><figcaption>Design system</figcaption>
+<section class="board system" data-frame="System">
+  <div><p class="type">صباح <b>الخير</b></p><p>خط Alexandria: رفيع للكلام العادي، وعريض لما يهم. أصغر نص في شاشات الأم ١٦ نقطة.</p></div>
+  <div><h3>الأزرار</h3><button class="capsule"><span>أخذتها</span><x-icon name="check"></x-icon></button><p style="margin-top:20px">زر أساسي واحد في كل شاشة، بارتفاع ٨٢ نقطة ليسهل ضغطه بيد ترتجف. لونه من لون الدواء.</p></div>
+  <div><h3>الحبوب</h3><div class="fiveup"><img src="renders/pill-pressure.png" alt=""><img src="renders/pill-sugar.png" alt=""><img src="renders/pill-stomach.png" alt=""><img src="renders/pill-vitamin.png" alt=""><img src="renders/pill-cholesterol.png" alt=""></div><p>مجسمات من Blender. كل دواء يُعرف بشكله ولونه معًا، لأن الناس يتذكرون منظر الحبة قبل اسمها.</p></div>
+  <div><h3>الألوان</h3><div class="tones"><span class="capsule" style="--c:var(--ink)">#2C0A12</span><span class="capsule" style="--c:var(--navy)">#1B3FA8</span><span class="capsule" style="--c:var(--red)">#DC2F1B</span><span class="capsule" style="--c:var(--mint);color:var(--ink)">#2FA87C</span><span class="capsule" style="--c:var(--amber);color:var(--ink)">#F79400</span><span class="capsule" style="--c:var(--lilac)">#8E6BD8</span></div><p style="margin-top:20px">الخلفية وردية دافئة كضوء الصباح، وتتحول إلى لون الغروب عندما تفوت جرعة.</p></div>
+</section></figure>
+
+<figure><figcaption>Overview</figcaption>
+<section class="board overview" data-frame="Overview"><div data-screen="today" style="--z:.6"></div><div data-screen="week" style="--z:.6"></div><div data-screen="medicine" style="--z:.6"></div><div data-screen="missed" style="--z:.6"></div><div data-screen="family" style="--z:.6"></div><div data-screen="add" style="--z:.6"></div></section></figure>
+</main>
+<script src="parts.js"></script>
+</body>
+</html>
